@@ -62,15 +62,6 @@ export default function DownloadDialog({ kind, onClose }: DownloadDialogProps) {
             <button className="button button-primary download-dialog-action" type="button" onClick={onClose}>Entendi</button>
           </div>
         )}
-        {kind === 'apk-demo' && (
-          <div className="download-dialog-content download-dialog-message">
-            <span className="download-dialog-symbol" aria-hidden="true">↓</span>
-            <span className="download-dialog-kicker">ARQUIVO DE DEMONSTRAÇÃO</span>
-            <h2 id="download-dialog-title">Download iniciado.</h2>
-            <p>O arquivo baixado é um TXT de demonstração, conforme solicitado. Ele não é um APK instalável; substitua-o pelo pacote Android assinado antes do lançamento.</p>
-            <button className="button button-primary download-dialog-action" type="button" onClick={onClose}>Entendi</button>
-          </div>
-        )}
       </div>
     </dialog>
   )

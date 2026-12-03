@@ -89,12 +89,11 @@ function App() {
 
     if (/Android/i.test(userAgent)) {
       const link = document.createElement('a')
-      link.href = publicPath('downloads/nutria-placeholder.txt')
-      link.download = 'nutria-preview.txt'
+      link.href = publicPath('downloads/nutria.apk')
+      link.download = 'nutria.apk'
       document.body.appendChild(link)
       link.click()
       link.remove()
-      setDownloadKind('apk-demo')
       return
     }
 
